@@ -22,7 +22,7 @@ module tt_um_Sumador4bits(
 
 endmodule
 
-module fulladder(
+module tt_um_fulladder(
     input a,
     input b,
     input cin,
